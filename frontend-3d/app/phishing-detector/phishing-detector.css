@@ -1,0 +1,114 @@
+.phishing-detector {
+  min-height: calc(100vh - 90px);
+  padding: 2rem 1rem;
+  background: radial-gradient(circle at 20% 30%, rgba(0,212,255,0.05), transparent);
+}
+
+.phishing-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.phishing-header h1 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+.phishing-header p {
+  color: #aaa;
+}
+
+.phishing-card {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+  border-radius: 24px;
+}
+
+.input-group {
+  margin-bottom: 1.5rem;
+}
+.input-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #00d4ff;
+}
+.url-input {
+  width: 100%;
+  padding: 0.8rem;
+  background: rgba(0,0,0,0.6);
+  border: 1px solid #333;
+  border-radius: 12px;
+  color: white;
+  font-family: monospace;
+  font-size: 1rem;
+}
+.url-input:focus {
+  border-color: #00d4ff;
+  outline: none;
+}
+
+.result {
+  padding: 1rem;
+  border-radius: 12px;
+  margin: 1.5rem 0;
+}
+.result.phish {
+  background: rgba(255,51,102,0.1);
+  border: 1px solid #ff3366;
+}
+.result.safe {
+  background: rgba(68,255,136,0.1);
+  border: 1px solid #44ff88;
+}
+.result-icon {
+  font-size: 2rem;
+  text-align: center;
+}
+.result-title {
+  font-weight: bold;
+  text-align: center;
+  margin: 0.5rem 0;
+}
+.reasons {
+  list-style: none;
+  padding-left: 1rem;
+}
+.reasons li {
+  font-size: 0.85rem;
+  margin: 0.3rem 0;
+  position: relative;
+}
+.reasons li::before {
+  content: '•';
+  color: #00d4ff;
+  position: absolute;
+  left: -0.8rem;
+}
+
+.phishing-tips {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+.phishing-tips h3 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+.phishing-tips ul {
+  list-style: none;
+  padding-left: 0;
+}
+.phishing-tips li {
+  font-size: 0.8rem;
+  color: #bbb;
+  margin-bottom: 0.3rem;
+  padding-left: 1rem;
+  position: relative;
+}
+.phishing-tips li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: #00d4ff;
+}

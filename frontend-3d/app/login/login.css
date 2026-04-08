@@ -1,0 +1,119 @@
+.login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 420px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--glass-border);
+  border-radius: 24px;
+  padding: 2rem;
+  box-shadow: 0 0 30px rgba(0,212,255,0.1);
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.login-title {
+  font-size: 2rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--neon-cyan), var(--neon-purple));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.login-subtitle {
+  color: #aaa;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+.form-label {
+  display: block;
+  font-size: 0.8rem;
+  margin-bottom: 0.3rem;
+  color: #ccc;
+}
+.input {
+  width: 100%;
+  padding: 0.7rem;
+  background: rgba(0,0,0,0.6);
+  border: 1px solid #333;
+  border-radius: 8px;
+  color: white;
+}
+.input:focus {
+  border-color: var(--neon-cyan);
+  outline: none;
+}
+
+.button {
+  width: 100%;
+  padding: 0.7rem;
+  background: linear-gradient(90deg, var(--neon-cyan), var(--neon-purple));
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+}
+.button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 12px var(--neon-cyan);
+}
+
+.divider {
+  text-align: center;
+  margin: 1.5rem 0;
+  position: relative;
+}
+.divider::before, .divider::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: calc(50% - 30px);
+  height: 1px;
+  background: #333;
+}
+.divider::before { left: 0; }
+.divider::after { right: 0; }
+.divider span { background: transparent; padding: 0 0.5rem; font-size: 0.75rem; color: #666; }
+
+.github-button {
+  width: 100%;
+  padding: 0.7rem;
+  background: transparent;
+  border: 1px solid #444;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.github-button:hover {
+  border-color: var(--neon-cyan);
+  background: rgba(0,212,255,0.1);
+}
+
+.error-message {
+  background: rgba(255,51,102,0.1);
+  border: 1px solid #f36;
+  border-radius: 8px;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  color: #f99;
+  text-align: center;
+  font-size: 0.8rem;
+}

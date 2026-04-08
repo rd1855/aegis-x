@@ -1,0 +1,74 @@
+.issue-list {
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  height: 100%;
+  padding-right: 0.25rem;
+}
+
+.issue-item {
+  padding: 0.75rem;
+  border-left: 4px solid;
+  border-radius: 8px;
+  background: rgba(0,0,0,0.3);
+  transition: 0.2s;
+  cursor: pointer;
+}
+.issue-item:hover {
+  transform: translateX(4px);
+  background: rgba(0,212,255,0.05);
+}
+
+.high { border-color: #ff3366; }
+.medium { border-color: #ffaa44; }
+.low { border-color: #44ff88; }
+
+.issue-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.3rem;
+}
+.issue-title {
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+.issue-severity-badge {
+  font-size: 0.65rem;
+  padding: 2px 8px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+.high .issue-severity-badge { background: rgba(255,51,102,0.3); color: #ff99bb; }
+.medium .issue-severity-badge { background: rgba(255,170,68,0.3); color: #ffcc88; }
+.low .issue-severity-badge { background: rgba(68,255,136,0.3); color: #aaffcc; }
+
+.issue-description {
+  font-size: 0.75rem;
+  color: #ccc;
+  margin: 0.3rem 0;
+}
+.issue-location {
+  font-size: 0.7rem;
+  font-family: monospace;
+  color: #888;
+  margin-top: 0.3rem;
+}
+.issue-fix {
+  font-size: 0.7rem;
+  color: #44ff88;
+  margin-top: 0.5rem;
+  padding-top: 0.3rem;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.issue-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #888;
+  gap: 0.5rem;
+}

@@ -1,0 +1,75 @@
+.metrics {
+  padding: 1rem;
+  background: rgba(10,10,20,0.4);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.metrics-score {
+  text-align: center;
+}
+.score {
+  font-size: 48px;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--neon-cyan), var(--neon-purple));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.score-label {
+  font-size: 11px;
+  color: #888;
+  letter-spacing: 1px;
+}
+
+.risk-row, .issues-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.risk-label, .issues-label {
+  font-size: 13px;
+  color: #aaa;
+}
+.risk-value.high { color: #ff3366; }
+.risk-value.medium { color: #ffaa44; }
+.risk-value.low { color: #44ff88; }
+.issues-count {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--neon-cyan);
+}
+
+.progress {
+  height: 6px;
+  background: #222;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--neon-cyan), var(--neon-purple));
+  border-radius: 3px;
+  transition: width 0.5s ease;
+}
+
+.metrics-loading {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.skeleton {
+  height: 40px;
+  background: linear-gradient(90deg, #1a1a2e, #2a2a3e, #1a1a2e);
+  background-size: 200% 100%;
+  animation: skeleton-loading 1.5s infinite;
+  border-radius: 8px;
+}
+@keyframes skeleton-loading {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}

@@ -1,0 +1,39 @@
+.logs {
+  height: 150px;
+  overflow-y: auto;
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  background: rgba(0,0,0,0.4);
+  border-radius: 8px;
+  padding: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.log-line {
+  border-left: 2px solid var(--neon-cyan);
+  padding-left: 0.5rem;
+  color: #b0b0b0;
+  transition: 0.2s;
+  word-break: break-word;
+}
+.log-line:hover {
+  color: var(--neon-cyan);
+  border-left-color: var(--neon-pink);
+  transform: translateX(2px);
+}
+
+.log-line.info { border-left-color: var(--neon-cyan); }
+.log-line.warning { border-left-color: #ffaa44; color: #ffcc88; }
+.log-line.error { border-left-color: #ff3366; color: #ff9999; }
+.log-line.success { border-left-color: #44ff88; color: #aaffcc; }
+
+.logs-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #555;
+  font-style: italic;
+}
